@@ -1,0 +1,66 @@
+.todo-container {
+    background-image: url('https://d2clawv67efefq.cloudfront.net/ccbp-static-website/todolistbg.png');
+    background-size: cover;
+    height: 100vh;
+}
+
+.todo-header {
+   text-align: center; 
+}
+.todo-heading {
+    color: white;
+    font-family: "Roboto";
+    font-weight: 700;
+    font-size: 50px;
+    padding: 10px;
+}
+
+.todo-paragraph {
+    color: white;
+    font-family: "Roboto";
+    font-style: normal;
+    font-size: 15px;
+    padding: 10px;
+}
+
+.todo-heading2 {
+    text-align: left;
+    color: white;
+    font-family: "Roboto";
+    font-style: normal;
+    font-weight: bold;
+    font-size: 20px;
+    padding-left: 10px;
+}
+
+.todo-para {
+    text-align: left;
+    color: white;
+    font-family: "Roboto";
+    font-style: normal;
+    font-size: 13px;
+    padding-left: 10px;
+}
+
+.button-header {
+    text-align: center;
+}
+
+.button {
+    text-align: center;
+    color: white;
+    font-family: "Roboto";
+    background-color: orange;
+    font-size: 15px;
+    width: 80px;
+    height: 40px;
+    font-weight: 600;
+}
+
+.todo-sec-para {
+    text-align: center;
+    color: white;
+    font-family: "Roboto";
+    font-size: 12px;
+    text-decoration: underline;
+}
